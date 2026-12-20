@@ -1,12 +1,23 @@
 # RNN and LSTM for SMS Spam Classification
 
-A PyTorch project comparing a vanilla Recurrent Neural Network (RNN) and a Long Short Term Memory (LSTM) network on binary SMS spam classification.
+A PyTorch learning project and hands on exercise comparing a vanilla Recurrent Neural Network (RNN) with a Long Short Term Memory (LSTM) network for binary SMS spam classification.
 
 Messages are classified as `ham` (legitimate, label 0) or `spam` (unwanted, label 1).
 
+## Start here
+
+This repository contains two complementary resources:
+
+| Resource | Purpose |
+| --- | --- |
+| [EXERCISE.md](EXERCISE.md) | Question sheet with point allocations, instructions, and TODO code skeletons. Use this to complete the assignment. |
+| [RNN_LSTM_Text_Classification.ipynb](RNN_LSTM_Text_Classification.ipynb) | Completed solution notebook with the preprocessing, RNN and LSTM implementations, training, and evaluation. Use it to review or compare your implementation. |
+
+The exercise is organized into four sections: data loading and cleaning, text tokenization and vocabulary construction, RNN and LSTM model implementation, and training and evaluation. It contains eight graded questions worth 80 points in total.
+
 ## Project workflow
 
-The notebook covers:
+The exercise and solution cover:
 
 1. Loading and inspecting the SMS Spam Collection dataset.
 2. Cleaning messages, removing empty entries and duplicates, and encoding labels.
@@ -18,7 +29,8 @@ The notebook covers:
 
 ## Repository contents
 
-- `RNN_LSTM_Text_Classification.ipynb`: Main notebook with preprocessing, model implementation, training, and evaluation.
+- `EXERCISE.md`: Assignment questions, point allocations, and TODO code skeletons.
+- `RNN_LSTM_Text_Classification.ipynb`: Completed Jupyter notebook solution.
 - `requirements.txt`: Python dependencies.
 - `.gitignore`: Excludes local datasets, environments, and generated files.
 
@@ -72,11 +84,11 @@ Download `spam.csv` from Kaggle or UCI and place it beside the notebook. Then la
 jupyter notebook
 ```
 
-Open `RNN_LSTM_Text_Classification.ipynb` and run the cells in order.
+Open the completed solution notebook to run the full workflow. The exercise document can be used independently as the assignment brief and TODO reference.
 
 ## Evaluation
 
-The notebook calculates accuracy, precision, recall, and F1 score for model evaluation. Run it in your environment to obtain the results. This README does not claim benchmark scores.
+The notebook calculates accuracy, precision, recall, and F1 score. Run it in your environment to obtain the results. This README does not claim benchmark scores.
 
 ## Implementation notes
 
