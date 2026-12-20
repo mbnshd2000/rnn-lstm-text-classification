@@ -99,4 +99,6 @@ The notebook calculates accuracy, precision, recall, and F1 score. Run it in you
 
 ## License
 
-No license has been specified. Standard copyright restrictions apply, and reuse is not automatically permitted.
+The MIT License in [LICENSE](LICENSE) applies only to the original solution implementation in `RNN_LSTM_Text_Classification.ipynb` and any original supporting code written for that solution.
+
+The assignment material in `EXERCISE.md` is included for educational reference. Its original author and licensing terms have not been identified, so it is not covered by the MIT License. The SMS Spam Collection dataset is also not included and remains subject to its own terms.
